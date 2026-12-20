@@ -1,0 +1,7 @@
+{
+  "name": "machimise-media-ranking",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "update": "node update.mjs" },
+  "dependencies": { "htmlparser2": "12.0.0" }
+}
