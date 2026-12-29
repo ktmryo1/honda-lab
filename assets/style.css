@@ -154,3 +154,17 @@ footer.site {
 }
 footer.site a { color: var(--muted); margin-right: 12px; }
 .lang-en { border-top: 1px dashed var(--border); margin-top: 32px; padding-top: 8px; }
+.pick-search { margin-top: 1.2rem; }
+.pick-search > label { display: block; font-weight: 700; }
+#pick-query { width: 100%; padding: .7rem; border-radius: 10px; font: inherit; font-size: 16px; border: 1px solid #848891; margin: .5rem 0; background: white; color: #202430; }
+.pick-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .35rem; }
+.pick-tools label { display: flex; gap: .4rem; align-items: center; min-height: 44px; cursor: pointer; }
+#pick-tiktok { width: 19px; height: 19px; margin: 0; accent-color: #b91c48; }
+#pick-count { margin: .25rem 0; font-weight: 700; }
+#pick-reset, #pick-more { cursor: pointer; font: inherit; min-height: 44px; color: #a31440; border: 1px solid; background: white; border-radius: 10px; padding: .35rem .8rem; }
+#pick-more { width: 100%; margin-top: 1rem; font-weight: 700; }
+.pick .number { font-weight: 700; font-size: .94rem; letter-spacing: .04em; color: #942345; }
+.pick { overflow-wrap: anywhere; min-width: 0; }
+.pick a.buy { margin-top: auto; }
+#picks-updated { display: block; }
+@media (max-width: 360px) { .picks { grid-template-columns: 1fr; } }
