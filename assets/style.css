@@ -70,7 +70,7 @@ main { padding-top: 24px; padding-bottom: 40px; }
 .hero { text-align: center; }
 .hero img { width: 120px; height: 120px; border-radius: 24px; }
 .hero h1 { margin: 10px 0 4px; font-size: 28px; }
-.hero p { color: var(--muted); margin: 4px 0; }
+.hero p { color: var(--muted); margin: 4px 0; text-wrap: balance; }
 .links { display: grid; gap: 10px; margin-top: 16px; }
 .links a {
   display: block;
@@ -138,6 +138,9 @@ button.secondary { background: #4b5263; }
 .pick a.buy:hover { opacity: .85; }
 .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .links a.primary:hover { color: #fff; opacity: .9; }
+@media (max-width: 370px) {
+  .hero .links a { padding-inline: 6px; font-size: 14px; }
+}
 .more { text-align: right; margin: 12px 0 0; }
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
